@@ -52,6 +52,9 @@ Pulsa **Enviar prueba** o **Enviar ejemplo de subida** (un aviso de ejemplo con 
 
 1. Crea **tu propio bot** con @BotFather, igual que arriba, y copia el token.
 2. Ve a **Ajustes → Avisos → Notificaciones → Mis avisos** y pégalo en **Token de tu bot de Telegram**.
+
+![Mis avisos](https://raw.githubusercontent.com/wiki/cucumba88/boxteam/images/web-23-ajustes-avisos.jpg)
+*La pestaña «Mis avisos».*
 3. Abre Telegram, busca tu bot y **envíale cualquier mensaje** para activarlo.
 4. Pulsa **Vincular bot**.
 5. Elige qué quieres recibir:

@@ -23,6 +23,9 @@ Todo lo que pongas aquí se puede cambiar después en [[Ajustes]]. Si usas Docke
 
 Pulsa **Probar conexión**. Hasta que la prueba sale bien no puedes seguir. Si cambias algún dato, vuelve a probar.
 
+![Datos del servidor FTP](https://raw.githubusercontent.com/wiki/cucumba88/boxteam/images/web-02-asistente-ftp.jpg)
+*Los mismos campos en la versión web del asistente. Fíjate en la ruta raíz «/».*
+
 Errores habituales:
 
 - *«El servidor ha rechazado la conexión»* o *«no responde»*: revisa host y puerto.

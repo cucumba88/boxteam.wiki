@@ -4,11 +4,16 @@ Cuando cambias algo verás «X cambios sin guardar». Pulsa **Guardar**, o **Gua
 
 ## General
 
+![Ajustes: bloque General](https://raw.githubusercontent.com/wiki/cucumba88/boxteam/images/web-20-ajustes-general.jpg)
+*El menú de bloques y el buscador de ajustes.*
+
 - **Apariencia:** tema Sistema, Oscuro o Claro.
 - **Preferencias:** pestaña inicial, orden por defecto de cada pestaña y vista por defecto de Películas (Agrupada/Archivos) y Series (Series/Episodios).
 - **Escritorio** (solo app): **Minimizar a bandeja**, para que al cerrar la ventana BoxTeam siga en la bandeja del sistema.
 
 ## Biblioteca
+
+![Ajustes: bloque Biblioteca](https://raw.githubusercontent.com/wiki/cucumba88/boxteam/images/web-21-ajustes-biblioteca.jpg)
 
 - **Metadatos e idioma:** clave de TMDB, claves opcionales de **OMDb** (nota de IMDb, gratis en omdbapi.com) y **TheTVDB**, orden de preferencia de las puntuaciones e **idioma por defecto** de la biblioteca.
 - **Tipos de carpeta:** pulsa **Cargar carpetas raíz FTP** y di qué es cada una: Películas, Series, Documentales, Mixto (auto-detectar) o Ignorar.
@@ -21,6 +26,9 @@ Cuando cambias algo verás «X cambios sin guardar». Pulsa **Guardar**, o **Gua
 
 ## Conexión
 
+![Ajustes: servidor FTP y permisos](https://raw.githubusercontent.com/wiki/cucumba88/boxteam/images/web-22-permisos-ftp.jpg)
+*Servidor FTP con el panel de permisos del usuario.*
+
 - **Servidor FTP:** host, puerto, usuario, contraseña, ruta raíz (si dudas, `/`) y FTPS. Botones **Probar conexión** y **Explorar raíz**, y el panel **Permisos del usuario FTP** que te dice si puedes listar, descargar, subir, crear carpetas y borrar.
 - **Descargas:** carpeta de descargas y máximo de descargas simultáneas (1–5).
 - **Servidores multimedia:** Emby (URL + API key) y Plex (URL + X‑Plex‑Token), para comprobar si un título ya está en tu servidor.
@@ -28,9 +36,13 @@ Cuando cambias algo verás «X cambios sin guardar». Pulsa **Guardar**, o **Gua
 
 ## Avisos
 
+![Ajustes: Avisos](https://raw.githubusercontent.com/wiki/cucumba88/boxteam/images/web-23-ajustes-avisos.jpg)
+
 - **Notificaciones:** pestañas **Canal de anuncios** y **Mis avisos**. Guía completa en [[Avisos de Telegram]].
 
 ## Sistema
+
+![Ajustes: Sistema y zona de peligro](https://raw.githubusercontent.com/wiki/cucumba88/boxteam/images/web-24-ajustes-sistema.jpg)
 
 - **Almacenamiento:** dónde está la base de datos (`library.db`). Si la cambias, BoxTeam la copia y se reinicia.
 - **Actualizaciones:** versión actual y botón **Buscar actualizaciones** ([[Actualizaciones]]).

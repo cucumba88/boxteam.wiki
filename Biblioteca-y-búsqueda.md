@@ -1,5 +1,8 @@
 ## Las pestañas
 
+![Biblioteca de BoxTeam](https://raw.githubusercontent.com/wiki/cucumba88/boxteam/images/web-10-biblioteca.jpg)
+*Vista de la biblioteca (en esta captura se han ocultado las carátulas).*
+
 | Pestaña | Qué muestra |
 | --- | --- |
 | **Todo** | Toda la biblioteca junta. |
@@ -18,6 +21,9 @@ BoxTeam decide qué es película, serie o documental según la carpeta del FTP y
 - **Filtros:** tipo, resolución (4K, 1080p…), códec de vídeo, HDR (incluido Dolby Vision), género y plataforma de streaming donde está el título.
 - **Orden:** lanzamiento, añadidos recientemente, mejor valorados, título A‑Z/Z‑A o año.
 - En listas largas tienes una barra de letras a un lado para saltar directamente a una inicial.
+
+![Panel de filtros](https://raw.githubusercontent.com/wiki/cucumba88/boxteam/images/web-11-filtros.jpg)
+*El panel de filtros, con el número de títulos de cada opción.*
 
 El orden y la vista por defecto de cada pestaña se cambian en **Ajustes → General → Preferencias**.
 

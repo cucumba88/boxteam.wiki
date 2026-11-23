@@ -26,6 +26,14 @@ Después abre `http://IP-DE-TU-NAS:47860`.
 3. **Asistente web** en dos pasos: datos del **servidor FTP** (pulsa «Probar conexión» antes de seguir) y la **API de TMDB**. Las descargas van a `/downloads` por defecto.
 4. Pulsa **Guardar y empezar** y BoxTeam empezará a indexar el FTP.
 
+![Crear la cuenta de administrador](https://raw.githubusercontent.com/wiki/cucumba88/boxteam/images/web-01-crear-admin.jpg)
+
+![Asistente web: servidor FTP](https://raw.githubusercontent.com/wiki/cucumba88/boxteam/images/web-02-asistente-ftp.jpg)
+*Paso 1: datos del FTP. «Conexión correcta» desbloquea «Siguiente».*
+
+![Asistente web: API de TMDB](https://raw.githubusercontent.com/wiki/cucumba88/boxteam/images/web-03-asistente-tmdb.jpg)
+*Paso 2: la clave de TMDB.*
+
 Para invitar a más gente, mira [[Modo web y usuarios]].
 
 ## Variables de entorno

@@ -28,6 +28,9 @@ En **Usuarios** tienes dos opciones:
 
 Desde la misma lista puedes cambiar el rol, poner una contraseña nueva o eliminar a alguien.
 
+![Página de usuarios](https://raw.githubusercontent.com/wiki/cucumba88/boxteam/images/web-30-usuarios-invitar.jpg)
+*Página de Usuarios con el formulario de invitación.*
+
 ## Seguridad
 
 - **Código por email al iniciar sesión (OTP):** en **Ajustes → Conexión → Interfaz web** activa **Requerir OTP por email al iniciar sesión** y rellena la **Configuración SMTP**. Al entrar, además de la contraseña te pedirá el código que llega al correo.

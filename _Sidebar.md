@@ -1,0 +1,22 @@
+**[[Inicio|Home]]**
+
+**Empezar**
+- [[Instalación]]
+- [[Docker y NAS]]
+- [[Primeros pasos]]
+- [[Actualizaciones]]
+
+**Usar BoxTeam**
+- [[Biblioteca y búsqueda]]
+- [[Seguimiento]]
+- [[Descargas]]
+- [[Subidas]]
+- [[Avisos de Telegram]]
+
+**Configurar**
+- [[Ajustes]]
+- [[Modo web y usuarios]]
+
+**Ayuda**
+- [[Preguntas frecuentes]]
+- [[Solución de problemas]]

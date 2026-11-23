@@ -1,0 +1,1 @@
+[Descargas (última versión)](https://github.com/cucumba88/boxteam/releases/latest) · [Repositorio](https://github.com/cucumba88/boxteam) · [Avisar de un error](https://github.com/cucumba88/boxteam/issues)

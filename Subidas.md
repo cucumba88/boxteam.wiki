@@ -1,5 +1,3 @@
-# Subidas
-
 La pestaña **Subidas** sirve para subir archivos al FTP con el nombre bien puesto y anunciarlos en Telegram.
 
 ## ¿Por qué no veo la pestaña?

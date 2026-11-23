@@ -1,5 +1,3 @@
-# Ajustes
-
 Los Ajustes están ordenados en cinco bloques en el menú lateral. Arriba tienes un **buscador** («Buscar ajustes…»): escribe, por ejemplo, «FTP», «Telegram» o «tema» y te lleva directo.
 
 Cuando cambias algo verás «X cambios sin guardar». Pulsa **Guardar**, o **Guardar y reindexar** si quieres que BoxTeam vuelva a escanear el FTP enseguida. **Descartar** deshace los cambios.

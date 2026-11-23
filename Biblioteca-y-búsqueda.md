@@ -1,5 +1,3 @@
-# Biblioteca y búsqueda
-
 ## Las pestañas
 
 | Pestaña | Qué muestra |

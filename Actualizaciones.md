@@ -1,5 +1,3 @@
-# Actualizaciones
-
 ## Cómo funciona
 
 Desde la **v0.21.0**, la app de escritorio se actualiza sola:

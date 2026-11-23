@@ -1,5 +1,3 @@
-# Solución de problemas
-
 ## Instalación
 
 | Problema | Solución |

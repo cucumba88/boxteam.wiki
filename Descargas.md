@@ -1,5 +1,3 @@
-# Descargas
-
 ## Cómo descargar
 
 Desde cualquier ficha pulsa **Descargar** (o, en series, **Descargar temporada**, **Descargar episodios visibles**…). Verás el aviso «Descarga añadida» con un acceso a la pestaña **Descargas**.

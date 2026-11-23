@@ -1,5 +1,3 @@
-# Primeros pasos
-
 La primera vez que abres la app de escritorio aparece el **asistente inicial**. Necesitas dos cosas:
 
 - Los **datos de acceso al FTP** (host, puerto, usuario y contraseña).

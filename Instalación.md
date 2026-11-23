@@ -1,5 +1,3 @@
-# Instalación
-
 Todas las versiones están en la página de **[Releases](https://github.com/cucumba88/boxteam/releases/latest)**. Cada versión nueva también se anuncia en el grupo de Telegram con los enlaces directos.
 
 | Sistema | Archivo | ¿Se actualiza solo? |

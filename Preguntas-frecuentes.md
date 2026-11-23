@@ -1,5 +1,3 @@
-# Preguntas frecuentes
-
 ### ¿BoxTeam es gratis?
 Sí. Solo necesitas acceso a un FTP y una clave de TMDB, que también es gratis.
 

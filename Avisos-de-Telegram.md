@@ -1,5 +1,3 @@
-# Avisos de Telegram
-
 BoxTeam usa Telegram para dos cosas distintas:
 
 | | **Canal de anuncios** | **Mis avisos** |

@@ -1,5 +1,3 @@
-# Seguimiento
-
 La pestaña **Seguimiento** es tu lista de títulos vigilados: películas que aún no están en el FTP o series de las que quieres cada episodio nuevo.
 
 ## Añadir un título

@@ -1,5 +1,3 @@
-# Modo web y usuarios
-
 Además de la app de escritorio, BoxTeam tiene una **interfaz web**: la misma biblioteca, pero desde el navegador de cualquier ordenador o móvil. Hay dos maneras de tenerla:
 
 1. **Con Docker** en un NAS o servidor: siempre encendida. Ver [[Docker y NAS]].

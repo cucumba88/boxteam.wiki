@@ -1,5 +1,3 @@
-# Docker y NAS
-
 Si tienes un NAS (Synology, Unraid, QNAP…) o un servidor en casa, puedes tener BoxTeam funcionando siempre y entrar desde el navegador de cualquier dispositivo. En Docker no hay ventana: todo se hace desde la **interfaz web**.
 
 La imagen oficial es `ghcr.io/cucumba88/boxteam` y está hecha para procesadores **x86_64 / amd64** (Intel o AMD; la mayoría de NAS Synology «+» lo son).

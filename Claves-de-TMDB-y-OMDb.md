@@ -25,12 +25,12 @@ Las dos claves son **personales**: cada uno saca la suya. Tardas unos 10 minutos
 1. Con la sesión iniciada, ve directamente a [themoviedb.org/settings/api](https://www.themoviedb.org/settings/api) (o pulsa tu avatar → **Ajustes** → **API** en el menú de la izquierda).
 2. Pulsa **Crear** (o *Create*) y elige el tipo **Developer**.
 3. Lee y **acepta las condiciones de uso**.
-4. Rellena el formulario. No te preocupes, se aprueba al momento:
+4. Rellena el formulario. No te preocupes, se aprueba al momento. Cada uno crea **su propia** «app» en TMDB y recibe su propia clave; que muchos la llamen BoxTeam no pasa nada.
 
 | Campo | Qué poner |
 | --- | --- |
 | **Tipo de uso** (*Type of Use*) | **Personal**. |
-| **Nombre de la aplicación** (*Application Name*) | `BoxTeam` |
+| **Nombre de la aplicación** (*Application Name*) | `BoxTeam` (o el nombre que quieras: es solo una etiqueta). |
 | **URL de la aplicación** (*Application URL*) | `https://github.com/cucumba88/boxteam` |
 | **Resumen** (*Application Summary*) | Algo corto, por ejemplo: «Uso personal para ver carátulas y sinopsis de mi biblioteca de películas y series». |
 | **Datos personales** | Nombre, correo, teléfono y dirección. Son para TMDB; BoxTeam no los ve. |

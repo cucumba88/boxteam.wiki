@@ -30,17 +30,17 @@
    *También llegas desde tu avatar → **Ajustes** → **API**.*
 2. Pulsa **Crear** (*Create*) y elige **Developer**.
 3. Acepta las **condiciones de uso**.
-4. Rellena el formulario así:
+4. Rellena el formulario **con tus propias palabras**:
 
    - **Tipo de uso** (*Type of Use*): `Personal`
-   - **Nombre de la aplicación** (*Application Name*): `BoxTeam`
-   - **URL de la aplicación** (*Application URL*): `https://github.com/cucumba88/boxteam`
-   - **Resumen** (*Application Summary*): `Uso personal para ver carátulas y sinopsis de mi biblioteca`
-   - **Tus datos** (nombre, correo, teléfono, dirección): los tuyos. Son para TMDB; BoxTeam no los ve.
+   - **Nombre de la aplicación** (*Application Name*): el que quieras, por ejemplo `Mi biblioteca` o `Pelis de casa`.
+   - **URL de la aplicación** (*Application URL*): si no tienes web, pon `http://localhost`.
+   - **Resumen** (*Application Summary*): una frase tuya sobre para qué la usas, por ejemplo que quieres ver carátulas y sinopsis de tus películas y series en casa.
+   - **Tus datos** (nombre, correo, teléfono, dirección): los tuyos de verdad. Son para TMDB; BoxTeam no los ve.
 
-5. Pulsa **Enviar** (*Submit*). Se aprueba al momento.
+5. Pulsa **Enviar** (*Submit*). Normalmente se aprueba al momento.
 
-> ℹ️ El nombre de la aplicación es solo una etiqueta. Cada uno crea su propia «app» en su cuenta y recibe su propia clave, así que no pasa nada porque muchos la llamen BoxTeam.
+> ℹ️ No copies el texto de otra persona. Cada uno pide **su propia** clave para **su propio** uso personal, así que el formulario debe describir tu caso. Y nunca compartas tu clave con nadie.
 
 ### Paso 3 · Copia la clave buena
 
@@ -60,7 +60,7 @@ En la misma página verás **dos** valores. Copia solo el primero:
 3. Rellena:
    - **Email**: tu correo (mejor Gmail; con Hotmail, Outlook y Yahoo tarda más).
    - **First Name / Last Name**: tu nombre y apellido.
-   - **Use**: `Personal media library app`
+   - **Use**: una frase tuya, por ejemplo que es para tu biblioteca personal.
 4. Pulsa **Submit**.
 
 ![Formulario de OMDb](https://raw.githubusercontent.com/wiki/cucumba88/boxteam/images/claves-omdb-formulario.jpg)

@@ -20,8 +20,9 @@ Funciona de dos formas:
 ## Empieza aquí
 
 1. [[Instalación]]: descarga e instala la app en tu sistema.
-2. [[Primeros pasos]]: el asistente inicial y la conexión al FTP.
-3. [[Biblioteca y búsqueda]]: cómo moverte por la biblioteca.
+2. [[Claves de TMDB y OMDb]]: consigue tus claves gratis antes de empezar.
+3. [[Primeros pasos]]: el asistente inicial y la conexión al FTP.
+4. [[Biblioteca y búsqueda]]: cómo moverte por la biblioteca.
 
 ## Todas las páginas
 
@@ -30,6 +31,7 @@ Funciona de dos formas:
 | [[Biblioteca y búsqueda]] | [[Instalación]] | [[Preguntas frecuentes]] |
 | [[Seguimiento]] | [[Docker y NAS]] | [[Solución de problemas]] |
 | [[Descargas]] | [[Primeros pasos]] | |
+| | [[Claves de TMDB y OMDb]] | |
 | [[Subidas]] | [[Ajustes]] | |
 | [[Avisos de Telegram]] | [[Modo web y usuarios]] | |
 | | [[Actualizaciones]] | |

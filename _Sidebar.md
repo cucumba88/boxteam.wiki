@@ -4,6 +4,7 @@
 - [[Instalación]]
 - [[Docker y NAS]]
 - [[Primeros pasos]]
+- [[Claves de TMDB y OMDb]]
 - [[Actualizaciones]]
 
 **Usar BoxTeam**

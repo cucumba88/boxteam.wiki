@@ -1,7 +1,7 @@
 La primera vez que abres la app de escritorio aparece el **asistente inicial**. Necesitas dos cosas:
 
 - Los **datos de acceso al FTP** (host, puerto, usuario y contraseña).
-- Una **clave de API de TMDB** (gratis), para traer carátulas, sinopsis y notas.
+- Una **clave de API de TMDB** (gratis), para traer carátulas, sinopsis y notas. Si aún no la tienes, mira [[Claves de TMDB y OMDb]].
 
 Todo lo que pongas aquí se puede cambiar después en [[Ajustes]]. Si usas Docker, el asistente es un poco distinto: mira [[Docker y NAS]].
 
@@ -34,10 +34,9 @@ Errores habituales:
 
 ## Paso 2: Metadatos (TMDB)
 
-1. Crea una cuenta gratis en [themoviedb.org](https://www.themoviedb.org/signup).
-2. Ve a **Ajustes de la cuenta → API** y solicita una clave (uso personal).
-3. Copia la **API Key (v3)**, la de 32 caracteres, y pégala en BoxTeam.
-4. Pulsa **Validar key** y elige el **idioma de la biblioteca** (español o inglés).
+1. Consigue tu clave gratis de TMDB. Tienes el paso a paso en [[Claves de TMDB y OMDb]].
+2. Pega la **API Key (v3)**, la de 32 caracteres (no el token largo que empieza por `eyJ…`).
+3. Pulsa **Validar key** y elige el **idioma de la biblioteca** (español o inglés).
 
 ## Paso 3: Descargas
 

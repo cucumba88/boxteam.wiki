@@ -15,7 +15,7 @@ Cuando cambias algo verás «X cambios sin guardar». Pulsa **Guardar**, o **Gua
 
 ![Ajustes: bloque Biblioteca](https://raw.githubusercontent.com/wiki/cucumba88/boxteam/images/web-21-ajustes-biblioteca.jpg)
 
-- **Metadatos e idioma:** clave de TMDB, claves opcionales de **OMDb** (nota de IMDb, gratis en omdbapi.com) y **TheTVDB**, orden de preferencia de las puntuaciones e **idioma por defecto** de la biblioteca.
+- **Metadatos e idioma:** clave de TMDB, claves opcionales de **OMDb** (nota de IMDb, gratis en omdbapi.com) y **TheTVDB** (cómo conseguir las de TMDB y OMDb: [[Claves de TMDB y OMDb]]), orden de preferencia de las puntuaciones e **idioma por defecto** de la biblioteca.
 - **Tipos de carpeta:** pulsa **Cargar carpetas raíz FTP** y di qué es cada una: Películas, Series, Documentales, Mixto (auto-detectar) o Ignorar.
 - **Enrutamiento de carpetas:** carpetas de destino de las descargas por tipo, subcarpetas A‑Z y reglas por género ([[Descargas]]).
 - **Perfiles de calidad:** para la auto-descarga del [[Seguimiento]].

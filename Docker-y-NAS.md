@@ -32,7 +32,7 @@ Después abre `http://IP-DE-TU-NAS:47860`.
 *Paso 1: datos del FTP. «Conexión correcta» desbloquea «Siguiente».*
 
 ![Asistente web: API de TMDB](https://raw.githubusercontent.com/wiki/cucumba88/boxteam/images/web-03-asistente-tmdb.jpg)
-*Paso 2: la clave de TMDB.*
+*Paso 2: la clave de TMDB (la de 32 caracteres; mira [[Claves de TMDB y OMDb]]).*
 
 Para invitar a más gente, mira [[Modo web y usuarios]].
 

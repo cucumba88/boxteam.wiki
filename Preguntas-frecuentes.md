@@ -1,5 +1,5 @@
 ### ¿BoxTeam es gratis?
-Sí. Solo necesitas acceso a un FTP y una clave de TMDB, que también es gratis.
+Sí. Solo necesitas acceso a un FTP y una clave de TMDB, que también es gratis ([[cómo conseguirla|Claves de TMDB y OMDb]]).
 
 ### ¿BoxTeam reproduce las películas?
 No. Es un explorador y gestor de descargas: te enseña lo que hay en el FTP y lo descarga a tu ordenador (o al NAS). Para verlo usa tu reproductor de siempre, Plex, Emby, etc.

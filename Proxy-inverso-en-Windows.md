@@ -49,6 +49,8 @@ Apunta la **dirección de BoxTeam** que usarás en el proxy:
 | **Qué instalas** | Docker Desktop + un contenedor | Un solo programa |
 | **Recomendado si…** | No quieres tocar archivos ni comandos | Quieres algo ligero |
 
+> 🖥️ **¿Usas Windows Server?** Ahí no funciona Docker Desktop: salta a **[Windows Server](#windows-server)**.
+
 ### Opción A: Nginx Proxy Manager (la más visual)
 
 **1. Instala Docker Desktop**
@@ -158,6 +160,91 @@ sc.exe start caddy
 
 Si algún día cambias el `Caddyfile`, aplica el cambio con `sc.exe stop caddy` y `sc.exe start caddy`.
 
+## Windows Server
+
+En **Windows Server no se puede usar Docker Desktop**, y el Docker que trae Server solo ejecuta contenedores de Windows, así que Nginx Proxy Manager no sirve ahí. Tienes dos opciones sin Docker:
+
+- **Caddy:** es la más sencilla. Sigue la **[Opción B](#opción-b-caddy-la-más-ligera)** tal cual: funciona igual en Windows Server. Si el servidor tiene IIS instalado, IIS ya ocupa los puertos 80 y 443; páralo antes (`iisreset /stop` y, para que no vuelva a arrancar, `Set-Service W3SVC -StartupType Disabled`) o usa la opción de IIS.
+- **IIS con win-acme:** el proxy que ya trae Windows Server. Tiene más pasos, pero es lo habitual si el servidor ya usa IIS para otras webs.
+
+### IIS con win-acme
+
+**1. Instala IIS con WebSocket**
+
+En **PowerShell (administrador)**:
+
+```powershell
+Install-WindowsFeature Web-Server, Web-WebSockets -IncludeManagementTools
+```
+
+Si IIS ya estaba instalado, este comando solo añade lo que falte. El módulo **WebSocket Protocol** es imprescindible para que BoxTeam se actualice en tiempo real.
+
+**2. Instala los dos complementos de proxy**
+
+Descarga e instala, en este orden, desde la web oficial de IIS:
+
+1. **[URL Rewrite](https://www.iis.net/downloads/microsoft/url-rewrite)**.
+2. **[Application Request Routing (ARR)](https://www.iis.net/downloads/microsoft/application-request-routing)**.
+
+**3. Activa el proxy**
+
+1. Abre el **Administrador de IIS** (*IIS Manager*).
+2. Haz clic en el **nombre del servidor** (arriba del todo, en la columna de la izquierda).
+3. Doble clic en **Application Request Routing Cache**.
+4. A la derecha, pulsa **Server Proxy Settings**, marca **Enable proxy** y pulsa **Apply**.
+
+**4. Crea el sitio de BoxTeam**
+
+1. Crea la carpeta vacía `C:\inetpub\boxteam`.
+2. En el Administrador de IIS, clic derecho en **Sites → Add Website**:
+
+   | Campo | Qué poner |
+   | --- | --- |
+   | **Site name** | `boxteam` |
+   | **Physical path** | `C:\inetpub\boxteam` |
+   | **Binding** | `http`, puerto `80` |
+   | **Host name** | `boxteam.example.com` |
+
+3. Abre el **Bloc de notas**, pega esto y guárdalo como `C:\inetpub\boxteam\web.config` (en **Tipo**, **Todos los archivos (\*.\*)**). Cambia `localhost:47860` por `IP-DEL-NAS:47860` si BoxTeam está en un NAS:
+
+   ```xml
+   <?xml version="1.0" encoding="UTF-8"?>
+   <configuration>
+     <system.webServer>
+       <rewrite>
+         <rules>
+           <rule name="Redirigir a HTTPS" stopProcessing="true">
+             <match url="(.*)" />
+             <conditions>
+               <add input="{HTTPS}" pattern="off" />
+               <add input="{REQUEST_URI}" pattern="^/\.well-known/" negate="true" />
+             </conditions>
+             <action type="Redirect" url="https://{HTTP_HOST}/{R:1}" redirectType="Permanent" />
+           </rule>
+           <rule name="BoxTeam" stopProcessing="true">
+             <match url="(.*)" />
+             <conditions>
+               <add input="{REQUEST_URI}" pattern="^/\.well-known/" negate="true" />
+             </conditions>
+             <action type="Rewrite" url="http://localhost:47860/{R:1}" />
+           </rule>
+         </rules>
+       </rewrite>
+     </system.webServer>
+   </configuration>
+   ```
+
+   La excepción de `/.well-known/` deja pasar la comprobación de Let's Encrypt, para que el certificado se pueda pedir y renovar.
+
+**5. Pide el certificado con win-acme**
+
+1. Descarga **[win-acme](https://www.win-acme.com)** (el `.zip` para x64) y descomprímelo en `C:\win-acme`.
+2. Abre `C:\win-acme\wacs.exe` como administrador (clic derecho → **Ejecutar como administrador**).
+3. Elige **N: Create certificate (default settings)**, selecciona el sitio **boxteam** y acepta las condiciones de Let's Encrypt cuando te lo pida. Te pedirá también un email para los avisos.
+4. win-acme pide el certificado, añade el enlace **https** en el puerto 443 al sitio y crea una **tarea programada** que lo renueva sola.
+
+Comprueba que `https://boxteam.example.com` abre desde el móvil con datos móviles y sigue con el **[Paso 3](#paso-3-decirle-a-boxteam-su-dirección-pública)**.
+
 ## Paso 3: decirle a BoxTeam su dirección pública
 
 1. En BoxTeam ve a **Ajustes → Conexión → Interfaz web** y escribe tu dirección en **URL de la app**, por ejemplo `https://boxteam.example.com` (sin barra al final).
@@ -188,6 +275,8 @@ Algunas operadoras usan **CG-NAT** y no dejan abrir puertos aunque lo configures
 | Funciona en casa pero no desde fuera | Pruébalo con datos móviles. Si sigue sin ir, revisa el reenvío de puertos o si tu operadora usa CG-NAT. |
 | La web carga pero no se actualiza hasta recargar | Activa **Websockets Support** en Nginx Proxy Manager. |
 | `docker compose up` dice que el puerto 80 o 443 está ocupado | Otro programa del PC (IIS, otro servidor web) lo está usando. Ciérralo o desactívalo. |
+| IIS: la web carga pero no se actualiza hasta recargar | Falta el módulo **WebSocket Protocol** (paso 1 de IIS). |
+| IIS: error *502.3* o la petición no llega a BoxTeam | Revisa que **Enable proxy** está activado en ARR (paso 3 de IIS). |
 | Todo deja de funcionar al rato | El PC se ha suspendido o reiniciado. Revisa la energía y que Docker Desktop o el servicio de Caddy arrancan con Windows. |
 
 Más ayuda en [[Solución de problemas]].

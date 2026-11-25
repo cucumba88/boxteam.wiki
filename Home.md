@@ -34,6 +34,7 @@ Funciona de dos formas:
 | | [[Claves de TMDB y OMDb]] | |
 | [[Subidas]] | [[Ajustes]] | |
 | [[Avisos de Telegram]] | [[Modo web y usuarios]] | |
+| | [[Acceso desde fuera con HTTPS]] | |
 | | [[Actualizaciones]] | |
 
 > ¿Algo no funciona o falta en el wiki? Pregunta en el grupo de Telegram o abre un *issue* en [GitHub](https://github.com/cucumba88/boxteam/issues).

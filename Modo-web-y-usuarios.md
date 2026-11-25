@@ -35,5 +35,5 @@ Desde la misma lista puedes cambiar el rol, poner una contraseña nueva o elimin
 
 - **Código por email al iniciar sesión (OTP):** en **Ajustes → Conexión → Interfaz web** activa **Requerir OTP por email al iniciar sesión** y rellena la **Configuración SMTP**. Al entrar, además de la contraseña te pedirá el código que llega al correo.
 - **URL de la app:** pon ahí la dirección pública con la que entras (por ejemplo `https://boxteam.midominio.com`). Se usa en los enlaces de los emails y para bloquear peticiones de otras webs.
-- Si la abres a Internet, ponla detrás de un **proxy inverso con HTTPS** ([[Docker y NAS]]). No expongas el puerto 47860 directamente.
+- Si la abres a Internet, ponla detrás de un **proxy inverso con HTTPS** ([[Acceso desde fuera con HTTPS]]). No expongas el puerto 47860 directamente.
 - Las contraseñas y claves guardadas nunca se muestran en la web: aparecen ocultas.

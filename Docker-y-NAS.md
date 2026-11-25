@@ -45,22 +45,17 @@ Casi todo se configura desde la web, en [[Ajustes]]. Solo estas variables se lee
 | `BOXTEAM_WEBGUI_PORT` | `47860` | Puerto interno. |
 | `BOXTEAM_WEBGUI_HOST` | `0.0.0.0` | IP de escucha interna. |
 | `BOXTEAM_WEBGUI_EXPOSED_PORT` | `47860` | Puerto externo, si lo cambias o usas un proxy. |
-| `BOXTEAM_WEBGUI_ALLOWED_ORIGINS` | (vacío) | Dirección pública desde la que entras, por ejemplo `https://boxteam.midominio.com`. **Ponla si abres BoxTeam a Internet.** |
+| `BOXTEAM_WEBGUI_ALLOWED_ORIGINS` | (vacío) | Dirección pública desde la que entras, por ejemplo `https://boxteam.example.com`. **Ponla si abres BoxTeam a Internet.** |
+| `BOXTEAM_TRUSTED_PROXIES` | `127.0.0.1,::1` | IPs exactas de tu proxy inverso, para que BoxTeam vea la IP real de quien entra ([[Acceso desde fuera con HTTPS]]). |
 
 ## Acceso desde fuera de casa (proxy inverso)
 
-Si lo publicas con nginx, Caddy, Traefik o el proxy inverso de Synology:
+Para entrar desde fuera con HTTPS, pon BoxTeam detrás de un proxy inverso como **Nginx Proxy Manager** (el más sencillo si no quieres tocar archivos), Caddy, SWAG, Traefik o el de Synology. No abras el puerto 47860 en el router.
 
-- Pon tu dirección pública en `BOXTEAM_WEBGUI_ALLOWED_ORIGINS` (o en **Ajustes → Conexión → Interfaz web → URL de la app**).
-- Activa **WebSocket**: BoxTeam lo usa (`/api/ws`) para actualizar la biblioteca en tiempo real. En nginx:
+Tienes la guía paso a paso en **[[Acceso desde fuera con HTTPS]]**. Lo imprescindible:
 
-```nginx
-proxy_http_version 1.1;
-proxy_set_header Upgrade $http_upgrade;
-proxy_set_header Connection "upgrade";
-```
-
-Caddy y Traefik lo hacen solos.
+- Activa el **WebSocket** en el proxy: BoxTeam lo usa (`/api/ws`) para actualizar la biblioteca en tiempo real.
+- Pon tu dirección pública en **Ajustes → Conexión → Interfaz web → URL de la app** o en `BOXTEAM_WEBGUI_ALLOWED_ORIGINS`, y reinicia el contenedor.
 
 ## Guías por plataforma
 

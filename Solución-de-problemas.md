@@ -54,7 +54,7 @@ Para ver exactamente qué puede hacer tu usuario, usa **Ajustes → Conexión �
 | Problema | Solución |
 | --- | --- |
 | No carga `http://IP:47860` | Comprueba que el contenedor está en marcha (`docker ps`) y que el puerto 47860 está publicado. |
-| La biblioteca no se actualiza en tiempo real detrás de un proxy | Activa WebSocket en el proxy ([[Docker y NAS]]). |
+| La biblioteca no se actualiza en tiempo real detrás de un proxy | Activa WebSocket en el proxy ([[Acceso desde fuera con HTTPS]]). |
 | Errores al entrar desde tu dominio | Pon tu dirección pública en **URL de la app** o en `BOXTEAM_WEBGUI_ALLOWED_ORIGINS`. |
 | *No tienes permiso para cambiar los ajustes* | Tu cuenta es de rol **Usuario**. Pide a un administrador que te cambie el rol. |
 | No llega el código OTP | Revisa la configuración SMTP en Ajustes → Conexión → Interfaz web, y la carpeta de spam. |

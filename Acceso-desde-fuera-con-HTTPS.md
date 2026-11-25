@@ -114,7 +114,7 @@ Añade al contenedor la variable:
 BOXTEAM_WEBGUI_ALLOWED_ORIGINS=https://boxteam.example.com
 ```
 
-En Unraid: edita el contenedor de BoxTeam, pulsa **Add another Path, Port, Variable, Label or Device**, elige **Variable**, pon `BOXTEAM_WEBGUI_ALLOWED_ORIGINS` como clave y tu dirección como valor, y pulsa **Apply**.
+En Unraid: edita el contenedor de BoxTeam y rellena el campo **Dirección pública (orígenes permitidos)** de la [plantilla](https://github.com/cucumba88/boxteam/blob/main/docker/unraid-template.xml). Si tu contenedor no tiene ese campo, pulsa **Add another Path, Port, Variable, Label or Device**, elige **Variable**, pon `BOXTEAM_WEBGUI_ALLOWED_ORIGINS` como clave y tu dirección como valor. Después pulsa **Apply**.
 
 Si entras por más de una dirección, sepáralas con comas: `https://boxteam.example.com,http://192.168.1.10:47860`.
 
@@ -136,7 +136,7 @@ La **URL de la app** también se usa para los enlaces de invitación que mandas 
 
 Detrás de un proxy, BoxTeam ve todas las conexiones como si vinieran del propio proxy. Eso afecta al **bloqueo por intentos fallidos de contraseña**: BoxTeam bloquea 15 minutos un usuario después de 5 fallos desde la misma IP, y si todas las peticiones parecen venir de la misma IP, los fallos de un desconocido pueden acabar bloqueando también a ese usuario cuando entra de verdad.
 
-Para que BoxTeam use la IP real (que el proxy le envía en la cabecera `X-Forwarded-For`), añade al contenedor de BoxTeam:
+Para que BoxTeam use la IP real (que el proxy le envía en la cabecera `X-Forwarded-For`), añade al contenedor de BoxTeam esta variable (en la plantilla de Unraid es el campo **Proxies de confianza**, dentro de *Show more settings*):
 
 ```
 BOXTEAM_TRUSTED_PROXIES=127.0.0.1,::1,IP-DEL-PROXY

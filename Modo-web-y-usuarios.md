@@ -1,7 +1,7 @@
 Además de la app de escritorio, BoxTeam tiene una **interfaz web**: la misma biblioteca, pero desde el navegador de cualquier ordenador o móvil. Hay dos maneras de tenerla:
 
 1. **Con Docker** en un NAS o servidor: siempre encendida. Ver [[Docker y NAS]].
-2. **Desde la app de escritorio:** en **Ajustes → Conexión → Interfaz web (LAN)**, activa **Activar interfaz web** y pulsa **Guardar + Iniciar ahora**. Luego entra desde otro dispositivo de tu red a `http://IP-DE-TU-ORDENADOR:47860`. La web solo funciona mientras la app esté abierta.
+2. **Desde la app de escritorio:** en **Ajustes → Conexión → Interfaz web (LAN)**, activa **Activar interfaz web** y pulsa **Guardar + Iniciar ahora**. Luego entra desde otro dispositivo de tu red a `http://IP-DE-TU-ORDENADOR:47860`. La web solo funciona mientras la app esté abierta. Para entrar desde fuera de casa, mira [[Acceso desde fuera en Windows]].
 
 ## Diferencias con la app de escritorio
 

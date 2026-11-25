@@ -18,6 +18,7 @@
 - [[Ajustes]]
 - [[Modo web y usuarios]]
 - [[Acceso desde fuera con HTTPS]]
+- [[Acceso desde fuera en Windows]]
 
 **Ayuda**
 - [[Preguntas frecuentes]]

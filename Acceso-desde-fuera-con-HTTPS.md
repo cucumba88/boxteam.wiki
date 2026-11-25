@@ -1,4 +1,4 @@
-> 🪟 **¿Tienes BoxTeam en un PC con Windows y no en un NAS?** Mira [[Acceso desde fuera en Windows]]: tiene opciones más sencillas, como Tailscale o Cloudflare Tunnel, que no necesitan abrir puertos.
+> 🪟 **¿Quieres montar el proxy en un PC con Windows?** Mira [[Proxy inverso en Windows]]: Nginx Proxy Manager con Docker Desktop o Caddy, paso a paso, tanto si BoxTeam está en ese PC como en un NAS.
 
 Si quieres entrar en BoxTeam desde el móvil o desde fuera de casa, **no abras el puerto 47860 en el router**. Lo correcto es poner delante un **proxy inverso** que se encargue del candado HTTPS (con un certificado gratuito de Let's Encrypt) y le pase las peticiones a BoxTeam.
 

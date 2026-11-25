@@ -18,7 +18,7 @@
 - [[Ajustes]]
 - [[Modo web y usuarios]]
 - [[Acceso desde fuera con HTTPS]]
-- [[Acceso desde fuera en Windows]]
+- [[Proxy inverso en Windows]]
 
 **Ayuda**
 - [[Preguntas frecuentes]]

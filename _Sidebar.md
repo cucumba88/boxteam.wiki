@@ -10,6 +10,7 @@
 **Usar BoxTeam**
 - [[Biblioteca y búsqueda]]
 - [[Seguimiento]]
+- [[Peticiones]]
 - [[Descargas]]
 - [[Subidas]]
 - [[Avisos de Telegram]]

@@ -32,6 +32,7 @@ Cuando cambias algo verás «X cambios sin guardar». Pulsa **Guardar**, o **Gua
 - **Servidor FTP:** host, puerto, usuario, contraseña, ruta raíz (si dudas, `/`) y FTPS. Botones **Probar conexión** y **Explorar raíz**, y el panel **Permisos del usuario FTP** que te dice si puedes listar, descargar, subir, crear carpetas y borrar.
 - **Descargas:** carpeta de descargas y máximo de descargas simultáneas (1–5).
 - **Servidores multimedia:** Emby (URL + API key) y Plex (URL + X‑Plex‑Token), para comprobar si un título ya está en tu servidor.
+- **Peticiones:** dirección del servidor de peticiones de tu grupo y tu cuenta. Guía en [[Peticiones]].
 - **Interfaz web (LAN)** (app de escritorio): activa la web para entrar desde el navegador de tu red local. Más en [[Modo web y usuarios]].
 
 ## Avisos

@@ -12,6 +12,7 @@ Funciona de dos formas:
 - 📚 Ver todo lo que hay en el FTP ordenado en **Películas**, **Series** y **Documentales**, con datos de TMDB.
 - 🔎 Buscar por título, nombre de archivo o release group y filtrar por resolución, HDR, códec, género o plataforma.
 - ⬇️ **Descargar** películas, episodios o temporadas enteras, con cola, reanudación y reintentos.
+- 🙋 **Pedir** lo que falta en el FTP y votar lo que piden los demás.
 - 🔖 Llevar una lista de **Seguimiento** y que BoxTeam descargue solo lo que aparezca con la calidad que quieras.
 - ⬆️ **Subir** archivos al FTP con el nombre bien formado (si tu usuario FTP tiene permiso de escritura).
 - 📣 Anunciar cada subida en un canal o grupo de **Telegram**, y recibir avisos personales.
@@ -30,6 +31,7 @@ Funciona de dos formas:
 | --- | --- | --- |
 | [[Biblioteca y búsqueda]] | [[Instalación]] | [[Preguntas frecuentes]] |
 | [[Seguimiento]] | [[Docker y NAS]] | [[Solución de problemas]] |
+| [[Peticiones]] | | |
 | [[Descargas]] | [[Primeros pasos]] | |
 | | [[Claves de TMDB y OMDb]] | |
 | [[Subidas]] | [[Ajustes]] | |

@@ -19,14 +19,14 @@
 | *Fallo al negociar FTPS* | Desactiva FTPS o activa **Aceptar certificados autofirmados**. |
 | *El FTP no devolvió ningún archivo de vídeo* | La **ruta raíz** apunta a una carpeta vacía. Prueba con `/`, o usa **Explorar raíz** en Ajustes. |
 
-Para ver exactamente qué puede hacer tu usuario, usa **Ajustes → Conexión → Servidor FTP → Permisos del usuario FTP → Volver a comprobar**.
+Para ver exactamente qué puede hacer tu usuario, usa **Ajustes → Conexión → Cuentas FTP → Editar → Permisos → Volver a comprobar**.
 
 ## Biblioteca
 
 | Problema | Solución |
 | --- | --- |
 | No aparece algo que ya está en el FTP | Pulsa **Actualizar** en la biblioteca y espera a que acabe. Revisa que su carpeta no esté en **Ignorar** en Tipos de carpeta. |
-| Una carpeta sale en la categoría equivocada | **Ajustes → Biblioteca → Tipos de carpeta**. |
+| Una carpeta sale en la categoría equivocada | **Ajustes → Conexión → Cuentas FTP → Editar → Carpetas**. |
 | Un título está mal emparejado | **Corregir coincidencia** en su ficha. |
 | Faltan carátulas o notas | **Ajustes → Biblioteca → Mantenimiento → Completar metadatos que faltan**. Comprueba también que la clave de TMDB funciona (botón **Probar**). |
 | Muchos datos raros o en otro idioma | **Ajustes → Sistema → Zona de peligro → Borrar metadatos y volver a buscarlos** (no toca tus correcciones manuales). |

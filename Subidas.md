@@ -5,7 +5,7 @@ La pestaña **Subidas** sirve para subir archivos al FTP con el nombre bien pues
 Solo aparece si se cumplen las dos cosas:
 
 1. Usas la **app de escritorio** (en el modo web no existe).
-2. Tu **usuario FTP puede escribir**. Compruébalo en **Ajustes → Conexión → Servidor FTP → Permisos del usuario FTP**: BoxTeam prueba a listar, descargar, subir, crear carpetas y borrar (crea y borra una carpeta temporal) y te dice qué puedes hacer. Si «Subir archivos» no sale con la marca verde, pide permiso de escritura a quien administra el FTP.
+2. Tu **usuario FTP puede escribir**. Compruébalo en **Ajustes → Conexión → Cuentas FTP → Editar → Permisos**: BoxTeam prueba a listar, descargar, subir, crear carpetas y borrar (crea y borra una carpeta temporal) y te dice qué puedes hacer. Si «Subir archivos» no sale con la marca verde, pide permiso de escritura a quien administra el FTP.
 
 ![Permisos del usuario FTP](https://raw.githubusercontent.com/wiki/cucumba88/boxteam/images/web-22-permisos-ftp.jpg)
 *Aquí se ve qué puede hacer tu usuario FTP. En este ejemplo no puede subir, así que la pestaña Subidas no aparece.*

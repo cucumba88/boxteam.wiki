@@ -26,6 +26,8 @@ Pulsa **Probar conexión**. Hasta que la prueba sale bien no puedes seguir. Si c
 ![Datos del servidor FTP](https://raw.githubusercontent.com/wiki/cucumba88/boxteam/images/web-02-asistente-ftp.jpg)
 *Los mismos campos en la versión web del asistente. Fíjate en la ruta raíz «/».*
 
+¿Tienes más de un FTP? Puedes añadir varias cuentas aquí mismo o más tarde ([[Cuentas FTP]]).
+
 Errores habituales:
 
 - *«El servidor ha rechazado la conexión»* o *«no responde»*: revisa host y puerto.
@@ -57,6 +59,6 @@ La primera vez puede tardar un rato si el FTP es grande; puedes ir usando la app
 
 ## Después del asistente
 
-- Si alguna carpeta del FTP sale en la categoría equivocada, ajústala en **Ajustes → Biblioteca → Tipos de carpeta** (Películas, Series, Documentales, Mixto o Ignorar).
+- Si alguna carpeta del FTP sale en la categoría equivocada, ajústala en **Ajustes → Conexión → Cuentas FTP → Editar → Carpetas** (Películas, Series, Documentales, Mixto o Ignorar).
 - Si quieres avisos en Telegram, sigue [[Avisos de Telegram]].
 - Echa un vistazo a [[Biblioteca y búsqueda]].

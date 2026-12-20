@@ -16,7 +16,7 @@ Cuando cambias algo verás «X cambios sin guardar». Pulsa **Guardar**, o **Gua
 ![Ajustes: bloque Biblioteca](https://raw.githubusercontent.com/wiki/cucumba88/boxteam/images/web-21-ajustes-biblioteca.jpg)
 
 - **Metadatos e idioma:** clave de TMDB, claves opcionales de **OMDb** (nota de IMDb, gratis en omdbapi.com) y **TheTVDB** (cómo conseguir las de TMDB y OMDb: [[Claves de TMDB y OMDb]]), orden de preferencia de las puntuaciones e **idioma por defecto** de la biblioteca.
-- **Tipos de carpeta:** pulsa **Cargar carpetas raíz FTP** y di qué es cada una: Películas, Series, Documentales, Mixto (auto-detectar) o Ignorar.
+- **Tipos de carpeta:** están en la ficha de cada cuenta FTP, en el bloque **Carpetas** ([[Cuentas FTP]]).
 - **Enrutamiento de carpetas:** carpetas de destino de las descargas por tipo, subcarpetas A‑Z y reglas por género ([[Descargas]]).
 - **Perfiles de calidad:** para la auto-descarga del [[Seguimiento]].
 - **Mantenimiento de la biblioteca:** BoxTeam lo hace solo al arrancar y cada 15 minutos, pero puedes forzarlo:
@@ -26,19 +26,19 @@ Cuando cambias algo verás «X cambios sin guardar». Pulsa **Guardar**, o **Gua
 
 ## Conexión
 
-![Ajustes: servidor FTP y permisos](https://raw.githubusercontent.com/wiki/cucumba88/boxteam/images/web-22-permisos-ftp.jpg)
-*Servidor FTP con el panel de permisos del usuario.*
+![Ajustes: cuentas FTP](https://raw.githubusercontent.com/wiki/cucumba88/boxteam/images/cuentas-ajustes.jpg)
 
-- **Servidor FTP:** host, puerto, usuario, contraseña, ruta raíz (si dudas, `/`) y FTPS. Botones **Probar conexión** y **Explorar raíz**, y el panel **Permisos del usuario FTP** que te dice si puedes listar, descargar, subir, crear carpetas y borrar.
+- **Cuentas FTP:** tus servidores, con su conexión, carpetas, subidas, peticiones y permisos. Guía en [[Cuentas FTP]].
+- **Tu lista de Plex:** sigue o pide lo que guardas en Plex ([[Lista de Plex]]).
 - **Descargas:** carpeta de descargas y máximo de descargas simultáneas (1–5).
 - **Servidores multimedia:** Emby (URL + API key) y Plex (URL + X‑Plex‑Token), para comprobar si un título ya está en tu servidor.
-- **Peticiones:** dirección del servidor de peticiones de tu grupo y tu cuenta. Guía en [[Peticiones]].
 - **Interfaz web (LAN)** (app de escritorio): activa la web para entrar desde el navegador de tu red local. Más en [[Modo web y usuarios]].
 
 ## Avisos
 
 ![Ajustes: Avisos](https://raw.githubusercontent.com/wiki/cucumba88/boxteam/images/web-23-ajustes-avisos.jpg)
 
+- **Avisos en la app:** qué llega a la campana ([[Avisos en la app]]).
 - **Notificaciones:** pestañas **Canal de anuncios** y **Mis avisos**. Guía completa en [[Avisos de Telegram]].
 
 ## Sistema

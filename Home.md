@@ -15,6 +15,8 @@ Funciona de dos formas:
 - 🙋 **Pedir** lo que falta en el FTP y votar lo que piden los demás.
 - 🔖 Llevar una lista de **Seguimiento** y que BoxTeam descargue solo lo que aparezca con la calidad que quieras.
 - ⬆️ **Subir** archivos al FTP con el nombre bien formado (si tu usuario FTP tiene permiso de escritura).
+- 🗂️ Juntar **varias cuentas FTP** en la misma biblioteca ([[Cuentas FTP]]).
+- 🔔 Ver tus **avisos** en la campana y tus **estadísticas** del año.
 - 📣 Anunciar cada subida en un canal o grupo de **Telegram**, y recibir avisos personales.
 - 🔄 **Actualizarse sola** a cada versión nueva (desde la v0.21.0).
 
@@ -31,7 +33,10 @@ Funciona de dos formas:
 | --- | --- | --- |
 | [[Biblioteca y búsqueda]] | [[Instalación]] | [[Preguntas frecuentes]] |
 | [[Seguimiento]] | [[Docker y NAS]] | [[Solución de problemas]] |
-| [[Peticiones]] | | |
+| [[Peticiones]] | [[Cuentas FTP]] | |
+| [[Avisos en la app]] | | |
+| [[Lista de Plex]] | | |
+| [[Estadísticas]] | | |
 | [[Descargas]] | [[Primeros pasos]] | |
 | | [[Claves de TMDB y OMDb]] | |
 | [[Subidas]] | [[Ajustes]] | |

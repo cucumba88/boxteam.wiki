@@ -4,42 +4,29 @@ Funciona con un **servidor de peticiones** que monta quien administra tu grupo. 
 
 ## Qué necesitas
 
-Dos cosas, y las dos te las da quien administra el grupo:
-
-1. **La dirección del servidor de peticiones**, por ejemplo `https://peticiones.tudominio.com`.
-2. **Tu usuario y tu contraseña** de peticiones. Cada persona tiene los suyos; no son los del FTP ni los de BoxTeam.
-
-### Cómo conseguir el usuario y la contraseña
-
-Lo normal es que el servidor tenga un **bot de Telegram** asociado al grupo. En ese caso:
-
-1. Abre un chat privado con el bot de peticiones de tu grupo (pregunta en el grupo cuál es si no lo sabes).
-2. Escríbele `/peticiones`.
-3. Si estás en el grupo, el bot te contesta con la **dirección del servidor**, tu **usuario** y una **contraseña**.
-
-> Guarda la contraseña en un sitio seguro: el bot solo te la enseña una vez.
-
-Si tu grupo no usa bot, pide el usuario y la contraseña directamente a quien administra el servidor.
-
-### Si pierdes la contraseña
-
-Escríbele `/nuevaclave` al bot. Te da una contraseña nueva y la anterior deja de funcionar (también en las sesiones abiertas). Después vuelve a conectar tu cuenta en BoxTeam con la nueva.
-
-Con `/ayuda` el bot te enseña todos sus comandos.
+1. **La dirección del servidor de peticiones**, por ejemplo `https://peticiones.tudominio.com`. Te la da quien administra tu grupo.
+2. **Telegram**, con la cuenta que está en el grupo. No hace falta otra contraseña.
 
 ## Conectar BoxTeam
 
-![Ajustes: Peticiones](https://raw.githubusercontent.com/wiki/cucumba88/boxteam/images/peticiones-ajustes.jpg)
+Cada cuenta FTP tiene sus propias peticiones:
 
-Ve a **Ajustes → Conexión → Peticiones**:
+1. Ve a **Ajustes → Conexión → Cuentas FTP** y edita la cuenta (el lápiz).
+2. Abre el bloque **Peticiones**, pega la dirección y guarda. En el modo web lo hace un administrador.
+3. En la misma cuenta, o en la pestaña Peticiones, pulsa **Conectar Telegram**.
 
-1. **Dirección del servidor:** pega la dirección y pulsa **Probar** para comprobar que responde. Guarda los ajustes.
-   - En el modo web la dirección es común a todos los usuarios de esa BoxTeam y solo la puede cambiar un administrador o editor.
-2. **Tu cuenta:** escribe tu usuario y tu contraseña y pulsa **Conectar**.
+![Conectar Telegram](https://raw.githubusercontent.com/wiki/cucumba88/boxteam/images/peticiones-telegram.jpg)
 
-Cuando conectas, BoxTeam guarda una sesión, **no tu contraseña**. Si la sesión caduca o cambias de contraseña, BoxTeam se desconecta solo y te vuelve a pedir el usuario. Con **Desconectar** cierras la sesión.
+4. Pulsa **Abrir Telegram** y confirma en el bot. La ventana se cierra sola.
+   - ¿Tienes Telegram en otro dispositivo? Envíale al bot, por privado, el mensaje `/vincular` con el código que ves. Dura 10 minutos.
 
-> En el modo web cada usuario de BoxTeam conecta su propia cuenta de peticiones, así cada uno vota con la suya.
+> En el modo web cada usuario de BoxTeam conecta su propia cuenta, así cada uno vota con la suya.
+
+### Si ya tenías usuario y contraseña
+
+**Siguen funcionando.** Si ya estabas conectado, no tienes que hacer nada. Para volver a entrar, pulsa **Ya tengo usuario y contraseña**, debajo de «Conectar Telegram». Si la has perdido, escríbele `/nuevaclave` al bot.
+
+BoxTeam guarda la sesión, **no tu contraseña**. Con **Desconectar** la cierras.
 
 ## Usar la pestaña
 
@@ -78,7 +65,7 @@ Si tu cuenta de peticiones es de administrador, en cada petición verás además
 
 ## Problemas frecuentes
 
-- **No veo la pestaña Peticiones:** falta la dirección del servidor en Ajustes.
+- **No veo la pestaña Peticiones:** ninguna cuenta FTP tiene la dirección del servidor. Ponla en **Ajustes → Conexión → Cuentas FTP**.
 - **«Usuario o contraseña incorrectos»:** revisa mayúsculas y espacios. Si no la recuerdas, pide una nueva con `/nuevaclave`.
 - **El bot no me contesta o dice que no estoy en el grupo:** el bot solo da cuentas a miembros del grupo. Habla con quien lo administra.
-- **«Probar» falla:** comprueba que la dirección empieza por `https://` y que la abres desde el navegador.
+- **No conecta con el servidor:** comprueba que la dirección empieza por `https://` y que la abres desde el navegador.

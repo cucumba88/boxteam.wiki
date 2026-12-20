@@ -13,9 +13,13 @@
 - [[Peticiones]]
 - [[Descargas]]
 - [[Subidas]]
+- [[Avisos en la app]]
 - [[Avisos de Telegram]]
+- [[Lista de Plex]]
+- [[Estadísticas]]
 
 **Configurar**
+- [[Cuentas FTP]]
 - [[Ajustes]]
 - [[Modo web y usuarios]]
 - [[Acceso desde fuera con HTTPS]]

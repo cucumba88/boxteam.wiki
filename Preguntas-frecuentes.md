@@ -8,7 +8,7 @@ No. Es un explorador y gestor de descargas: te enseña lo que hay en el FTP y lo
 Para ver y descargar, BoxTeam **solo lee**. Solo escribe en el FTP cuando tú subes algo en la pestaña [[Subidas]] (y, si falla, puede borrar ese archivo a medias). Ninguna opción de la «Zona de peligro» toca el FTP.
 
 ### ¿Qué pongo en «Ruta raíz»?
-Si no lo sabes, deja **`/`**. BoxTeam recorre todas las carpetas y clasifica lo que encuentra. Luego puedes ignorar carpetas en **Ajustes → Biblioteca → Tipos de carpeta**.
+Si no lo sabes, deja **`/`**. BoxTeam recorre todas las carpetas y clasifica lo que encuentra. Luego puedes ignorar carpetas en **Ajustes → Conexión → Cuentas FTP → Editar → Carpetas**.
 
 ### ¿Cada cuánto aparece lo nuevo?
 BoxTeam mira el FTP al arrancar y **cada 15 minutos**. Si no quieres esperar, pulsa **Actualizar** en la biblioteca.

@@ -13,7 +13,7 @@
 | **Descargas** | La cola y el historial ([[Descargas]]). |
 | **Subidas** | Solo en la app de escritorio y si tu FTP permite escribir ([[Subidas]]). |
 
-BoxTeam decide qué es película, serie o documental según la carpeta del FTP y el nombre del archivo. Si una carpeta sale en el sitio equivocado, cámbiala en **Ajustes → Biblioteca → Tipos de carpeta**.
+BoxTeam decide qué es película, serie o documental según la carpeta del FTP y el nombre del archivo. Si una carpeta sale en el sitio equivocado, cámbiala en **Ajustes → Conexión → Cuentas FTP → Editar → Carpetas**.
 
 ## Buscar y filtrar
 
